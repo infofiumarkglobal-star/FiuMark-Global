@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FiuMark Global | Book Marketing Company</title>
+<meta name="description" content="FiuMark Global is a book marketing company founded in 2016 by Rafiu Malik. Amazon optimization, sales funnels, author websites, social media and Goodreads/Listopia promotion.">
+<meta property="og:title" content="FiuMark Global | Book Marketing Company">
+<meta property="og:description" content="Book marketing for authors since 2016. Fiction, nonfiction and children's books.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B2254">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"FiuMark Global",
+  "description":"Book marketing company serving authors since 2016.",
+  "foundingDate":"2016",
+  "founder":{"@type":"Person","name":"Rafiu Malik","jobTitle":"Founder & CEO"},
+  "email":"info.flumarkglobal@gmail.com"
+}
+</script>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0B2254;
+  --navy2:#081a42;
+  --gold:#FFA81F;
+  --gold-text:#a35f00;
+  --paper:#fbfaf6;
+  --paper2:#f1eee5;
+  --ink:#1c2438;
+  --muted:#586178;
+  --line:#d9d4c5;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3","Segoe UI",Arial,sans-serif;
+}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);font-size:1.05rem;color:var(--ink);line-height:1.7;background:var(--paper)}
+img{max-width:100%;height:auto;display:block;image-rendering:auto}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1120px,92%);margin:0 auto}
+section{padding:84px 0}
+.alt{background:var(--paper2)}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--navy);line-height:1.2;font-weight:700}
+h2{font-size:2.1rem;margin-bottom:16px}
+h3{font-size:1.2rem;margin-bottom:8px}
+p{color:var(--muted);margin-bottom:14px}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--navy);padding:10px 16px;z-index:999;font-weight:700}
+.skip:focus{left:10px;top:10px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* Section label with rule */
+.label{display:flex;align-items:center;gap:14px;font-size:.82rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-text);margin-bottom:18px}
+.label::after{content:"";flex:0 0 60px;height:2px;background:var(--gold)}
+.intro{max-width:680px;margin-bottom:44px}
+
+/* Buttons */
+.btn{display:inline-block;padding:13px 26px;font-family:var(--sans);font-weight:700;font-size:1rem;border:2px solid var(--navy);border-radius:3px;cursor:pointer;transition:background .2s,color .2s}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.btn-line{background:transparent;border-color:#fff;color:#fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
+
+/* Topbar + header */
+.topbar{background:var(--navy2);color:#c9d4ef;font-size:.9rem;padding:8px 0}
+.topbar .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.topbar a{color:var(--gold)}
+.header{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-logo{height:56px;min-width:56px;display:block}
+.brand-logo img{height:56px;width:auto;object-fit:contain}
+.brand-name{font-family:var(--serif);font-size:1.35rem;font-weight:700;color:var(--navy)}
+.brand-name b{color:var(--gold-text)}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a:not(.btn){font-weight:600;color:var(--navy);padding:4px 0;border-bottom:2px solid transparent}
+.nav a:not(.btn):hover{border-bottom-color:var(--gold)}
+.nav .btn{padding:9px 20px;font-size:.95rem}
+.menu-btn{display:none;background:none;border:1px solid var(--navy);color:var(--navy);font-size:1.5rem;line-height:1;padding:6px 12px;cursor:pointer;border-radius:3px}
+
+/* Hero */
+.hero{background:var(--navy);color:#fff;padding:84px 0 76px}
+.hero-in{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.hero .est{display:inline-block;border-top:2px solid var(--gold);padding-top:8px;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:22px;font-weight:700}
+.hero h1{color:#fff;font-size:2.9rem;margin-bottom:20px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{color:#d3dcf2;font-size:1.12rem;max-width:560px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.hero-art{background:#fff;border:1px solid var(--gold);padding:30px;text-align:center}
+.hero-art img{margin:0 auto;width:auto;max-width:100%;max-height:300px}
+.hero-art small{display:block;margin-top:14px;color:var(--muted);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* Facts strip */
+.facts{background:var(--gold);padding:0}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:26px 18px;border-right:1px solid rgba(11,34,84,.25)}
+.fact:first-child{border-left:1px solid rgba(11,34,84,.25)}
+.fact strong{display:block;font-family:var(--serif);font-size:2rem;color:var(--navy);line-height:1.1}
+.fact span{font-size:.92rem;color:var(--navy);font-weight:600}
+
+/* About */
+.about-top{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:start}
+.glance{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy)}
+.glance h3{padding:18px 24px 0}
+.glance dl{padding:8px 24px 20px}
+.glance div{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.glance div:last-child{border-bottom:0}
+.glance dt{color:var(--muted);font-size:.95rem}
+.glance dd{font-weight:700;color:var(--navy);text-align:right}
+.about-photo{margin-top:24px;border:1px solid var(--line);background:#fff;padding:8px}
+.about-photo img{margin:0 auto}
+.about-photo.img-missing{display:none}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.value{padding:26px 24px 8px 0}
+.value+.value{padding-left:24px;border-left:1px solid var(--line)}
+.value b{font-family:var(--serif);color:var(--navy);font-size:1.1rem;display:block;margin-bottom:6px}
+.value p{font-size:.98rem}
+
+/* Challenge */
+.problems{display:grid;grid-template-columns:1fr 1fr;gap:0 60px}
+.problem{display:flex;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.problem .no{font-family:var(--serif);font-size:1.7rem;color:var(--gold-text);line-height:1;min-width:44px}
+.problem p{margin:0}
+
+/* Services */
+.svc{display:grid;grid-template-columns:70px 1fr 1fr;gap:30px;padding:34px 0;border-top:1px solid var(--navy)}
+.svc:last-of-type{border-bottom:1px solid var(--navy)}
+.svc .no{font-family:var(--serif);font-size:2.2rem;color:var(--gold-text);line-height:1}
+.svc h3{font-size:1.5rem}
+.svc ul li{position:relative;padding:6px 0 6px 22px;color:var(--muted);border-bottom:1px dotted var(--line)}
+.svc ul li::before{content:"";position:absolute;left:0;top:15px;width:9px;height:2px;background:var(--gold)}
+.svc ul li:last-child{border-bottom:0}
+.svc h4{font-family:var(--sans);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
+
+/* Amazon table */
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+th,td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--navy);color:#fff;font-family:var(--sans);font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+td:first-child{font-weight:700;color:var(--navy);width:22%}
+tr:last-child td{border-bottom:0}
+
+/* Process */
+.dark{background:var(--navy);color:#fff}
+.dark h2,.dark h3{color:#fff}
+.dark p{color:#c9d4ef}
+.dark .label{color:var(--gold)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:2px solid var(--gold)}
+.step{padding:26px 20px 10px 0}
+.step+.step{padding-left:20px;border-left:1px solid rgba(255,255,255,.18)}
+.step .no{font-family:var(--serif);font-size:2rem;color:var(--gold);display:block;margin-bottom:6px}
+.step h3{font-size:1.1rem}
+.step p{font-size:.96rem}
+
+/* Needs */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.checks li{position:relative;padding:11px 0 11px 34px;border-bottom:1px solid var(--line);color:var(--muted)}
+.checks li::before{content:"\2713";position:absolute;left:0;top:10px;width:22px;height:22px;background:var(--navy);color:var(--gold);font-size:.8rem;font-weight:700;display:flex;align-items:center;justify-content:center;border-radius:50%}
+.checks li b{color:var(--navy)}
+
+/* Why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.why div{padding:22px 0;border-top:1px solid var(--line)}
+.why b{font-family:var(--serif);color:var(--navy);font-size:1.1rem;display:block;margin-bottom:4px}
+.why p{margin:0;font-size:.98rem}
+
+/* Genres */
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{border:1px solid var(--navy);color:var(--navy);padding:6px 16px;font-weight:600;font-size:.95rem;background:#fff}
+
+/* Founder */
+.ceo{display:grid;grid-template-columns:380px 1fr;gap:56px;align-items:start}
+.ceo-photo{background:#fff;border:1px solid var(--line);border-bottom:5px solid var(--gold);padding:10px;position:relative}
+.ceo-photo img{margin:0 auto;width:auto;max-width:100%}
+.ceo-photo.img-missing{min-height:320px;background:var(--navy)}
+.ceo-photo.img-missing::after{content:"RM";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);color:var(--gold);font-size:4rem}
+.ceo-card{margin-top:18px;background:var(--navy);color:#fff;padding:22px 24px}
+.ceo-card h3{color:#fff;margin:0}
+.ceo-card .role{color:var(--gold);font-weight:700;margin-bottom:10px}
+.ceo-card li{padding:5px 0;color:#d3dcf2;font-size:.97rem;border-top:1px solid rgba(255,255,255,.15)}
+.ceo-story p{color:var(--ink)}
+.ceo-story .lead{font-family:var(--serif);font-size:1.3rem;line-height:1.5;color:var(--navy);border-left:4px solid var(--gold);padding-left:18px;margin-bottom:22px}
+.more{display:none}
+.more.open{display:block}
+.ceo-story .btn{margin-top:8px}
+
+/* FAQ */
+.faq{max-width:820px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;color:var(--navy);list-style:none;position:relative;padding-right:34px;font-size:1.08rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:-4px;font-size:1.7rem;color:var(--gold-text);font-weight:400}
+details[open] summary::after{content:"\2212"}
+details p{margin:12px 0 0}
+
+/* CTA */
+.cta{background:var(--navy);text-align:left;padding:64px 0}
+.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta h2{color:#fff;margin:0 0 6px;font-size:1.9rem}
+.cta p{color:#c9d4ef;margin:0}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+.cinfo{border-top:1px solid var(--line);margin-top:24px}
+.cinfo div{padding:14px 0;border-bottom:1px solid var(--line)}
+.cinfo b{display:block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-text)}
+.cinfo a,.cinfo span{color:var(--navy);font-weight:600;word-break:break-all}
+.form{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);padding:32px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-weight:700;color:var(--navy);font-size:.92rem;margin-bottom:14px}
+input,select,textarea{width:100%;margin-top:6px;padding:11px 13px;border:1px solid #c4bfae;border-radius:3px;font:inherit;font-weight:400;color:var(--ink);background:#fff}
+input:focus,select:focus,textarea:focus{border-color:var(--navy)}
+label.check{font-weight:400;display:flex;gap:10px;align-items:flex-start;color:var(--muted)}
+label.check input{width:auto;margin-top:6px}
+.status{margin:14px 0 0;font-weight:700}
+.status.ok{color:#1a7a39}
+.status.err{color:#b3261e}
+
+/* Legal */
+.legal{padding:60px 0}
+.legal h2{font-size:1.5rem}
+.legal .two{gap:50px}
+.legal p,.legal li{font-size:.96rem}
+.legal li{color:var(--muted);padding:3px 0 3px 18px;position:relative}
+.legal li::before{content:"";position:absolute;left:0;top:14px;width:8px;height:2px;background:var(--gold)}
+
+/* Footer */
+.footer{background:var(--navy2);color:#c9d4ef;padding-top:56px}
+.foot{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:36px;padding-bottom:40px}
+.footer h4{font-family:var(--sans);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.footer a{display:block;padding:4px 0;color:#c9d4ef;word-break:break-all}
+.footer a:hover{color:var(--gold)}
+.footer p{color:#9fb0d8;font-size:.96rem}
+.footer .brand-name{color:#fff}
+.footer .brand-logo,.footer .brand-logo img{height:64px}
+.copy{border-top:1px solid rgba(255,255,255,.14);padding:18px 0;font-size:.9rem;color:#9fb0d8}
+.copy .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.copy a{display:inline;color:#c9d4ef;margin-left:16px}
+
+#toTop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border:0;border-radius:3px;background:var(--gold);color:var(--navy);font-size:1.3rem;font-weight:700;cursor:pointer;display:none;z-index:99}
+#toTop.show{display:block}
+
+/* Responsive */
+@media(max-width:1000px){
+  .menu-btn{display:block}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);flex-direction:column;align-items:flex-start;padding:20px 4%;gap:14px;border-bottom:1px solid var(--line)}
+  .nav.open{display:flex}
+  .hero-in,.about-top,.two,.contact,.ceo{grid-template-columns:1fr}
+  .hero-art{max-width:380px}
+  .ceo-photo{max-width:420px}
+  .values{grid-template-columns:1fr 1fr}
+  .value:nth-child(3){padding-left:0;border-left:0}
+  .steps{grid-template-columns:1fr 1fr}
+  .step:nth-child(3){padding-left:0;border-left:0}
+  .svc{grid-template-columns:50px 1fr}
+  .svc ul{grid-column:2}
+  .why{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  section{padding:58px 0}
+  .hero{padding:56px 0}
+  .hero h1{font-size:2.1rem}
+  h2{font-size:1.7rem}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .fact:nth-child(3){border-left:1px solid rgba(11,34,84,.25)}
+  .problems,.why,.values,.steps,.row,.foot{grid-template-columns:1fr}
+  .value+.value,.step+.step{padding-left:0;border-left:0}
+  .svc{grid-template-columns:1fr;gap:12px}
+  .svc ul{grid-column:1}
+  .topbar .wrap{justify-content:center;text-align:center}
+  .cta .wrap{flex-direction:column;align-items:flex-start}
+  th,td{padding:12px}
+  td:first-child{width:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Book marketing for authors &middot; Since 2016</span>
+    <a href="mailto:info.flumarkglobal@gmail.com">info.flumarkglobal@gmail.com</a>
+  </div>
+</div>
+
+<header class="header" id="top">
+  <div class="wrap header-in">
+    <a href="#top" class="brand" aria-label="FiuMark Global home">
+      <span class="brand-logo"><img data-img="logo" alt="FiuMark Global logo"></span>
+      <span class="brand-name">FiuMark <b>Global</b></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+    <nav class="nav" id="menu">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#founder">Founder</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-gold">Free Consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="est">Established 2016</span>
+      <h1>Marketing for books, <em>by people who work with books</em></h1>
+      <p>FiuMark Global is a book marketing company. We help authors get found on Amazon, build a path from curious reader to buyer, and keep their books visible online. Fiction, nonfiction and children's titles.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-gold">Request a Free Consultation</a>
+        <a href="#services" class="btn btn-line">See What We Do</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img data-img="logo" alt="FiuMark Global">
+      <small>FiuMark Global &middot; Book Marketing</small>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <div class="fact"><strong>2016</strong><span>Year founded</span></div>
+    <div class="fact"><strong>300+</strong><span>Books marketed</span></div>
+    <div class="fact"><strong>Nearly 200</strong><span>Authors served</span></div>
+    <div class="fact"><strong>All genres</strong><span>Fiction, nonfiction, children's</span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-top">
+      <div>
+        <div class="label">About the company</div>
+        <h2>We started with a simple observation: good books go unread</h2>
+        <p>Rafiu Malik founded FiuMark Global in 2016 after seeing how many well-written books never reached the readers they were written for. The problem was rarely the writing. It was visibility.</p>
+        <p>Since then we have marketed more than 300 books for nearly 200 authors. Every project starts with the book itself: the genre, the reader, the author's goals. Then we decide which tools make sense.</p>
+        <a href="#contact" class="btn btn-navy">Talk to Our Team</a>
+      </div>
+      <div>
+        <div class="glance">
+          <h3>Company at a glance</h3>
+          <dl>
+            <div><dt>Company</dt><dd>FiuMark Global</dd></div>
+            <div><dt>Industry</dt><dd>Book marketing</dd></div>
+            <div><dt>Founded</dt><dd>2016</dd></div>
+            <div><dt>Founder &amp; CEO</dt><dd>Rafiu Malik</dd></div>
+            <div><dt>Books marketed</dt><dd>300+</dd></div>
+            <div><dt>Authors served</dt><dd>Nearly 200</dd></div>
+            <div><dt>Genres</dt><dd>All</dd></div>
+            <div><dt>Delivery</dt><dd>Online</dd></div>
+          </dl>
+        </div>
+        <!-- OPTIONAL ABOUT PICTURE: save a file as images/about.png. If it is missing, this box hides itself. -->
+        <div class="about-photo" data-wrap><img data-img="about" alt="FiuMark Global"></div>
+      </div>
+    </div>
+
+    <div class="values">
+      <div class="value"><b>Mission</b><p>Help authors reach more readers through clear, honest and effective marketing.</p></div>
+      <div class="value"><b>Vision</b><p>Be the marketing partner authors trust for the long run, not just for launch week.</p></div>
+      <div class="value"><b>Approach</b><p>Study the book and its readers first. Build the plan second.</p></div>
+      <div class="value"><b>Values</b><p>Integrity, plain speaking and respect for every author's work.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHALLENGE -->
+<section class="alt">
+  <div class="wrap">
+    <div class="label">The problem</div>
+    <h2>Why good books stay hidden</h2>
+    <p class="intro">Thousands of titles are published every day. A book that is not set up to be found competes with all of them, and usually loses.</p>
+    <div class="problems">
+      <div class="problem"><span class="no">01</span><div><h3>Weak discoverability</h3><p>Readers cannot buy a book that never appears in their search results.</p></div></div>
+      <div class="problem"><span class="no">02</span><div><h3>An under-optimized Amazon page</h3><p>Wrong keywords, wrong categories or a thin description keep a book out of sight.</p></div></div>
+      <div class="problem"><span class="no">03</span><div><h3>No path to purchase</h3><p>Interest without a clear next step turns into visitors who leave.</p></div></div>
+      <div class="problem"><span class="no">04</span><div><h3>No online home</h3><p>Without a proper website, an author has nowhere to build trust.</p></div></div>
+      <div class="problem"><span class="no">05</span><div><h3>Irregular social media</h3><p>Posting in bursts makes it hard to build an audience that stays.</p></div></div>
+      <div class="problem"><span class="no">06</span><div><h3>No time for marketing</h3><p>Most authors would rather be writing than running campaigns.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="label">Services</div>
+    <h2>What we do for authors</h2>
+    <p class="intro">Choose one service or combine several. Scope and pricing are agreed with you before any work starts.</p>
+
+    <!-- Edit the bullet points below so they match exactly what you deliver. -->
+    <div class="svc" id="amazon">
+      <span class="no">01</span>
+      <div><h3>Amazon Optimization</h3><p>Your Amazon page is where most book sales are decided. We make sure it is set up so the right readers find the book and want to buy it.</p></div>
+      <div><h4>Typically covers</h4><ul>
+        <li>Keyword research</li><li>Category selection</li><li>Title, subtitle and metadata review</li><li>Book description rewrite</li><li>Author page review</li></ul></div>
+    </div>
+
+    <div class="svc" id="funnel">
+      <span class="no">02</span>
+      <div><h3>Sales Funnel Marketing</h3><p>A funnel gives a curious reader a clear route from first click to purchase, and a reason to stay in touch afterwards.</p></div>
+      <div><h4>Typically covers</h4><ul>
+        <li>Book landing page</li><li>Reader sign-up and free-sample offer</li><li>Email follow-up sequence</li><li>Link and tracking setup</li></ul></div>
+    </div>
+
+    <div class="svc" id="website">
+      <span class="no">03</span>
+      <div><h3>Website Creation &amp; Redesign</h3><p>A professional author or book website that looks right on a phone, loads quickly and gives readers confidence.</p></div>
+      <div><h4>Typically covers</h4><ul>
+        <li>New author or book website</li><li>Redesign of an outdated site</li><li>Mobile-friendly layout</li><li>Contact and newsletter forms</li></ul></div>
+    </div>
+
+    <div class="svc" id="social">
+      <span class="no">04</span>
+      <div><h3>Social Media Management</h3><p>Steady, on-brand posting that builds an audience of real readers rather than a pile of followers.</p></div>
+      <div><h4>Typically covers</h4><ul>
+        <li>Profile setup and branding</li><li>Content calendar</li><li>Post design and captions</li><li>Scheduling and monthly review</li></ul></div>
+    </div>
+
+    <div class="svc" id="goodreads">
+      <span class="no">05</span>
+      <div><h3>Goodreads &amp; Listopia</h3><p>Goodreads is where many dedicated readers decide what to read next. We set your presence up properly and work Listopia lists that fit the book.</p></div>
+      <div><h4>Typically covers</h4><ul>
+        <li>Author profile and book page setup</li><li>Listopia list research</li><li>List submissions</li><li>Guidance on reader engagement</li></ul></div>
+    </div>
+
+    <p style="margin-top:26px"><b style="color:var(--navy)">Something else?</b> If your book needs a service that is not listed, tell us what you need and we will say honestly whether we can help.</p>
+  </div>
+</section>
+
+<!-- AMAZON TABLE -->
+<section class="alt">
+  <div class="wrap">
+    <div class="label">Amazon optimization</div>
+    <h2>What we look at on your Amazon page</h2>
+    <p class="intro">An audit usually starts with these five areas.</p>
+    <table>
+      <thead><tr><th>Area</th><th>What we check</th></tr></thead>
+      <tbody>
+        <tr><td>Keywords</td><td>Whether the book uses the terms readers in your genre actually search for.</td></tr>
+        <tr><td>Categories</td><td>Whether the book sits on the right shelves, where it can be seen by the right readers.</td></tr>
+        <tr><td>Metadata</td><td>Title, subtitle, series and other details set up correctly and consistently.</td></tr>
+        <tr><td>Listing content</td><td>The description and author page: clear, honest and written to help a reader decide.</td></tr>
+        <tr><td>Reader signals</td><td>Ethical steps that support visibility, within Amazon's rules.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="dark" id="process">
+  <div class="wrap">
+    <div class="label">How we work</div>
+    <h2>A five-step process</h2>
+    <p class="intro">So you always know what is happening and what comes next.</p>
+    <div class="steps">
+      <div class="step"><span class="no">1</span><h3>Discovery</h3><p>We learn about your book, your goals and your readers.</p></div>
+      <div class="step"><span class="no">2</span><h3>Strategy</h3><p>We propose a plan that fits your genre and budget.</p></div>
+      <div class="step"><span class="no">3</span><h3>Setup</h3><p>We optimize pages, build what is needed and prepare the campaign.</p></div>
+      <div class="step"><span class="no">4</span><h3>Launch</h3><p>Promotion begins on the channels we agreed on.</p></div>
+      <div class="step"><span class="no">5</span><h3>Review</h3><p>We look at progress together and adjust the plan.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE NEED -->
+<section>
+  <div class="wrap two">
+    <div>
+      <div class="label">Getting started</div>
+      <h2>What we need from you</h2>
+      <p>A short brief is enough to begin. The more we know about the book, the better the plan.</p>
+      <ul class="checks">
+        <li><b>Book details:</b> title, genre and a link if it is already published</li>
+        <li><b>Your goals:</b> what you want the book to achieve</li>
+        <li><b>Your materials:</b> cover, description and any existing author bio</li>
+        <li><b>Your timeline:</b> launch date or where you are in the journey</li>
+        <li><b>Access:</b> to the accounts we will be working on, shared securely</li>
+      </ul>
+    </div>
+    <div>
+      <div class="label">Our commitments</div>
+      <h2>What you can expect from us</h2>
+      <p>Marketing is full of big promises. Ours are modest and we keep them.</p>
+      <ul class="checks">
+        <li><b>Honest advice:</b> we will tell you what we think will and will not work</li>
+        <li><b>No guarantees we cannot keep:</b> nobody can promise sales or rankings</li>
+        <li><b>Methods within platform rules:</b> we do not use shortcuts that put your book at risk</li>
+        <li><b>Clear communication:</b> straight answers and regular updates</li>
+        <li><b>Your book stays yours:</b> your voice, your content, your rights</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="alt">
+  <div class="wrap">
+    <div class="label">Why FiuMark Global</div>
+    <h2>Why authors work with us</h2>
+    <div class="why" style="margin-top:30px">
+      <div><b>Books are all we do</b><p>Book marketing is our business, not a side service.</p></div>
+      <div><b>Working since 2016</b><p>Years of hands-on experience in the publishing space.</p></div>
+      <div><b>Every genre</b><p>Fiction, nonfiction and children's books.</p></div>
+      <div><b>Plans made for the book</b><p>No copy-and-paste campaigns.</p></div>
+      <div><b>Several services, one team</b><p>Amazon, web, social and Goodreads handled together.</p></div>
+      <div><b>Led by the founder</b><p>Guided by Rafiu Malik's hands-on experience.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GENRES + WHO -->
+<section>
+  <div class="wrap two">
+    <div>
+      <div class="label">Genres</div>
+      <h2>Every genre</h2>
+      <p>We market fiction, nonfiction and children's books. A few of the areas we work in:</p>
+      <div class="tags">
+        <span>Fiction</span><span>Nonfiction</span><span>Children's Books</span><span>Fantasy</span><span>Romance</span><span>Mystery &amp; Thriller</span><span>Self-Help</span><span>Business</span><span>Memoir</span><span>Picture Books</span>
+      </div>
+    </div>
+    <div>
+      <div class="label">Who we help</div>
+      <h2>Authors at every stage</h2>
+      <ul class="checks">
+        <li>First-time authors preparing a launch</li>
+        <li>Independent and self-published authors</li>
+        <li>Authors whose books are not selling</li>
+        <li>Children's book authors and illustrators</li>
+        <li>Nonfiction authors and business experts</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section id="founder" class="alt">
+  <div class="wrap">
+    <div class="label">Our founder</div>
+    <h2 style="margin-bottom:36px">Meet Rafiu Malik, Founder &amp; CEO | FiuMark Global</h2>
+    <div class="ceo">
+      <div>
+        <div class="ceo-photo" data-wrap><img data-img="ceo" alt="Rafiu Malik, Founder and CEO of FiuMark Global"></div>
+        <div class="ceo-card">
+          <h3>Rafiu Malik</h3>
+          <p class="role">Founder &amp; CEO</p>
+          <ul>
+            <li>Founded FiuMark Global in 2016</li>
+            <li>Nearly 200 authors served</li>
+            <li>300+ books marketed</li>
+            <li>Fiction, nonfiction and children's books</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ceo-story">
+        <p class="lead">He started FiuMark Global because too many good books never found their readers.</p>
+        <p>Rafiu Malik founded FiuMark Global in 2016. He had seen talented authors publish books they were proud of, and then watch them disappear into a crowded market. He set out to change that.</p>
+        <p>Since then he has led the company through nearly 200 authors and more than 300 books across fiction, nonfiction and children's genres.</p>
+        <div class="more" id="more">
+          <!-- PASTE YOUR OWN FULL FOUNDER STORY HERE. Use one <p>...</p> for each paragraph. -->
+          <p>Under his leadership, FiuMark Global has grown into a full-service book marketing company covering Amazon optimization, sales funnels, website creation, social media and Goodreads promotion.</p>
+          <p>His belief is simple: every book deserves a fair chance to be discovered, and every author deserves a marketing partner who treats their work with care.</p>
+        </div>
+        <button class="btn btn-navy" id="moreBtn" type="button">Read His Full Story</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="label">FAQ</div>
+    <h2>Questions authors ask us</h2>
+    <div class="faq" style="margin-top:28px">
+      <details><summary>What does FiuMark Global do?</summary><p>We are a book marketing company. We help authors with Amazon optimization, sales funnels, websites, social media and Goodreads promotion.</p></details>
+      <details><summary>When was the company founded?</summary><p>FiuMark Global was founded in 2016 by Rafiu Malik.</p></details>
+      <details><summary>Which genres do you work with?</summary><p>All genres, including fiction, nonfiction and children's books.</p></details>
+      <details><summary>Does my book have to be published already?</summary><p>No. We work with authors before launch and after publication.</p></details>
+      <details><summary>Can I choose just one service?</summary><p>Yes. You can take a single service or combine several into a full campaign.</p></details>
+      <details><summary>Can you guarantee sales or rankings?</summary><p>No, and be wary of anyone who does. We use sound methods that improve your book's visibility and give it the best possible chance.</p></details>
+      <details><summary>How much does it cost?</summary><p>It depends on the book and the goals. Send us a message and we will recommend a plan and a quote.</p></details>
+      <details><summary>How do I get started?</summary><p>Fill in the contact form below. We will review your details and reply with next steps.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <h2>Ready to talk about your book?</h2>
+      <p>Tell us where it is today and we will suggest a sensible next step.</p>
+    </div>
+    <a href="#contact" class="btn btn-gold">Request a Free Consultation</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <div class="label">Contact</div>
+      <h2>Let's talk about your book</h2>
+      <p>Fill in the form and a member of our team will reply by email.</p>
+      <div class="cinfo">
+        <div><b>Email</b><a href="mailto:info.flumarkglobal@gmail.com">info.flumarkglobal@gmail.com</a></div>
+        <div><b>Services</b><span>Delivered online</span></div>
+        <!-- ADD WHEN READY (copy the pattern above):
+        <div><b>Phone / WhatsApp</b><a href="tel:+000000000">+000 000 000</a></div>
+        <div><b>Address</b><span>Your office address</span></div>
+        <div><b>Hours</b><span>Mon - Fri, 9:00 - 17:00</span></div>
+        -->
+      </div>
+    </div>
+
+    <form id="contactForm" class="form">
+      <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+      <input type="hidden" name="subject" value="New enquiry from FiuMark Global website">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="row">
+        <label>Full name *<input type="text" name="name" required></label>
+        <label>Email *<input type="email" name="email" required></label>
+      </div>
+      <div class="row">
+        <label>Phone<input type="tel" name="phone"></label>
+        <label>Book title<input type="text" name="book_title"></label>
+      </div>
+      <div class="row">
+        <label>Genre<input type="text" name="genre"></label>
+        <label>Amazon link<input type="url" name="amazon_link" placeholder="https://"></label>
+      </div>
+      <div class="row">
+        <label>Service needed
+          <select name="service">
+            <option>Not sure yet</option>
+            <option>Amazon Optimization</option>
+            <option>Sales Funnel Marketing</option>
+            <option>Website Creation / Redesign</option>
+            <option>Social Media Management</option>
+            <option>Goodreads / Listopia</option>
+            <option>Full Marketing Campaign</option>
+          </select>
+        </label>
+        <label>Where are you in your journey?
+          <select name="stage">
+            <option>Still writing</option>
+            <option>Preparing to launch</option>
+            <option>Recently published</option>
+            <option>Published, sales are slow</option>
+          </select>
+        </label>
+      </div>
+      <label>Message *<textarea name="message" rows="5" required></textarea></label>
+      <label class="check"><input type="checkbox" required> I agree to be contacted about my enquiry and have read the <a href="#privacy" style="text-decoration:underline">Privacy Notice</a>.</label>
+      <button type="submit" class="btn btn-gold" id="sendBtn">Send Message</button>
+      <p class="status" id="formStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- LEGAL (DRAFT: have a professional review before relying on it) -->
+<section class="legal alt">
+  <div class="wrap two">
+    <div id="privacy">
+      <h2>Privacy Notice</h2>
+      <p>When you use our contact form we collect the details you enter: your name, email, phone number, book information and message.</p>
+      <ul>
+        <li>We use this information only to reply to your enquiry and to discuss our services.</li>
+        <li>Form submissions are delivered through a third-party form service (Web3Forms) to our email.</li>
+        <li>We do not sell your personal information.</li>
+        <li>To ask us to correct or delete your details, email us.</li>
+      </ul>
+    </div>
+    <div id="terms">
+      <h2>Terms of Use</h2>
+      <p>The content on this website is provided for general information about FiuMark Global and its services.</p>
+      <ul>
+        <li>The scope, timeline and fees of any project are agreed with you in writing before work begins.</li>
+        <li>We do not guarantee specific sales, rankings or reviews.</li>
+        <li>You confirm that you own, or have the right to use, the material you give us.</li>
+        <li>Content and design on this website belong to FiuMark Global unless stated otherwise.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap foot">
+    <div>
+      <div class="brand">
+        <span class="brand-logo"><img data-img="logo" alt="FiuMark Global logo"></span>
+        <span class="brand-name">FiuMark <b>Global</b></span>
+      </div>
+      <p style="margin-top:14px">Book marketing for authors since 2016. Founded by Rafiu Malik.</p>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <a href="#about">About</a>
+      <a href="#founder">Our Founder</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <a href="#amazon">Amazon Optimization</a>
+      <a href="#funnel">Sales Funnels</a>
+      <a href="#website">Website Design</a>
+      <a href="#social">Social Media</a>
+      <a href="#goodreads">Goodreads / Listopia</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="mailto:info.flumarkglobal@gmail.com">info.flumarkglobal@gmail.com</a>
+      <a href="#contact">Free Consultation</a>
+      <!-- Social links go here when you have them:
+      <a href="https://facebook.com/yourpage" target="_blank" rel="noopener">Facebook</a> -->
+    </div>
+  </div>
+  <div class="copy">
+    <div class="wrap">
+      <span>&copy; <span id="year">2025</span> FiuMark Global. All rights reserved.</span>
+      <span><a href="#privacy">Privacy</a><a href="#terms">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Back to top">&uarr;</button>
+
+<script>
+// 1) Pictures: try each file name until one loads
+var PICTURES = {
+  logo:  ['images/logo.png','images/logo.png.png','images/logo.jpg','images/logo.jpeg','images/logo.webp'],
+  ceo:   ['images/ceo.png','images/ceo.png.png','images/ceo.jpg','images/ceo.jpeg','images/ceo.webp','images/ceo.jfif','images/ceo.PNG','images/ceo.JPG'],
+  about: ['images/about.png','images/about.png.png','images/about.jpg','images/about.jpeg','images/about.webp']
+};
+document.querySelectorAll('img[data-img]').forEach(function (img) {
+  var list = PICTURES[img.dataset.img] || [];
+  var i = 0;
+  function next() {
+    if (i >= list.length) {
+      img.style.display = 'none';
+      var wrap = img.closest('[data-wrap]');
+      if (wrap) wrap.classList.add('img-missing');
+      return;
+    }
+    img.src = list[i++];
+  }
+  img.onerror = next;
+  next();
+});
+
+// 2) Mobile menu
+var menuBtn = document.getElementById('menuBtn');
+var menu = document.getElementById('menu');
+menuBtn.addEventListener('click', function () { menu.classList.toggle('open'); });
+menu.querySelectorAll('a').forEach(function (a) {
+  a.addEventListener('click', function () { menu.classList.remove('open'); });
+});
+
+// 3) Founder story toggle
+var moreBtn = document.getElementById('moreBtn');
+var more = document.getElementById('more');
+moreBtn.addEventListener('click', function () {
+  var open = more.classList.toggle('open');
+  moreBtn.textContent = open ? 'Show Less' : 'Read His Full Story';
+});
+
+// 4) Back to top
+var toTop = document.getElementById('toTop');
+window.addEventListener('scroll', function () {
+  toTop.classList.toggle('show', window.scrollY > 600);
+});
+toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+// 5) Footer year
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// 6) Contact form (Web3Forms)
+var form = document.getElementById('contactForm');
+var statusEl = document.getElementById('formStatus');
+var sendBtn = document.getElementById('sendBtn');
+form.addEventListener('submit', function (e) {
+  e.preventDefault();
+  var data = new FormData(form);
+  if (data.get('access_key') === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+    statusEl.className = 'status err';
+    statusEl.textContent = 'The form is not connected yet. Add your Web3Forms access key in index.html.';
+    return;
+  }
+  sendBtn.disabled = true;
+  sendBtn.textContent = 'Sending...';
+  fetch('https://api.web3forms.com/submit', { method: 'POST', body: data })
+    .then(function (r) { return r.json(); })
+    .then(function (res) {
+      if (res.success) {
+        statusEl.className = 'status ok';
+        statusEl.textContent = 'Thank you. Your message has been sent and we will reply soon.';
+        form.reset();
+      } else {
+        statusEl.className = 'status err';
+        statusEl.textContent = 'Something went wrong. Please email us directly.';
+      }
+    })
+    .catch(function () {
+      statusEl.className = 'status err';
+      statusEl.textContent = 'Network error. Please try again or email us directly.';
+    })
+    .finally(function () {
+      sendBtn.disabled = false;
+      sendBtn.textContent = 'Send Message';
+    });
+});
+</script>
+</body>
+</html>
